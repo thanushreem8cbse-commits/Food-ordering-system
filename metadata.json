@@ -1,0 +1,6 @@
+{
+  "name": "AuraEats",
+  "description": "An editorial food ordering, live delivery tracking, and kitchen analytics platform powered by a 3NF normalized relational architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
